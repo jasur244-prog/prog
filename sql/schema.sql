@@ -1,0 +1,16 @@
+CREATE TABLE IF NOT EXISTS orders (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    client_name VARCHAR(100) NOT NULL,
+    client_phone VARCHAR(32) NOT NULL,
+    contact_pref VARCHAR(32) NOT NULL,
+    contact_time VARCHAR(64) DEFAULT '',
+    location VARCHAR(255) DEFAULT '',
+    object_type VARCHAR(32) DEFAULT 'residential',
+    object_state VARCHAR(32) DEFAULT 'unknown',
+    categories VARCHAR(255) DEFAULT '',
+    source VARCHAR(100) DEFAULT '',
+    brief TEXT,
+    status VARCHAR(40) NOT NULL DEFAULT 'SALES_WAIT_ACCEPT',
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
